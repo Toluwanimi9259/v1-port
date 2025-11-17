@@ -17,7 +17,7 @@ export interface Project {
   solution: string;
   outcome: string;
   publishedDate: string;
-  detailImage: string;
+  detailImage: string[];
 }
 
 export interface Message {

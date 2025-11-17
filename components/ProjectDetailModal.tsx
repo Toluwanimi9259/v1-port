@@ -15,9 +15,11 @@ const DetailSection: React.FC<{ title: string, children: React.ReactNode }> = ({
 
 const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClose }) => {
   const [isVisible, setIsVisible] = useState(false);
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
   useEffect(() => {
     if (project) {
+      setCurrentImageIndex(0);
       // Delay visibility to allow the component to mount first, then animate
       const timer = setTimeout(() => setIsVisible(true), 10);
       return () => clearTimeout(timer);
@@ -37,15 +39,31 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
       handleClose();
     }
   };
+
+  const handleNextImage = () => {
+    if (project && currentImageIndex < project.detailImage.length - 1) {
+      setCurrentImageIndex(currentImageIndex + 1);
+    }
+  };
+
+  const handlePrevImage = () => {
+    if (currentImageIndex > 0) {
+      setCurrentImageIndex(currentImageIndex - 1);
+    }
+  };
   
   if (!project) return null;
+
+  const hasMultipleImages = project.detailImage.length > 1;
 
   return (
     <div
       className={`fixed inset-0 z-50 flex items-center justify-center p-4 transition-opacity duration-300 ${isVisible ? 'opacity-100' : 'opacity-0'}`}
-      onClick={handleBackdropClick}
     >
-      <div className="absolute inset-0 bg-black/70 backdrop-blur-sm"></div>
+      <div 
+        className="absolute inset-0 bg-black/70 backdrop-blur-sm"
+        onClick={handleBackdropClick}
+      ></div>
       
       <div 
         className={`relative bg-gray-900/50 border border-gray-700 backdrop-blur-xl rounded-lg shadow-2xl w-full max-w-7xl max-h-[90vh] overflow-hidden flex flex-col transition-all duration-300 ease-in-out ${isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'}`}
@@ -99,13 +117,49 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
             </div>
           </div>
 
-          {/* Right Column: Image */}
-          <div className="w-full lg:w-2/3 bg-gray-900 flex items-center justify-center p-6 md:p-8 overflow-hidden">
+          {/* Right Column: Image Slideshow */}
+          <div className="w-full lg:w-2/3 bg-gray-900 flex flex-col items-center justify-center p-6 md:p-8 overflow-hidden relative">
             <img 
-              src={project.detailImage} 
-              alt={`${project.title} diagram`} 
+              src={project.detailImage[currentImageIndex]} 
+              alt={`${project.title} diagram ${currentImageIndex + 1}`} 
               className="max-w-full max-h-full w-auto h-auto object-contain rounded-md shadow-lg"
             />
+            
+            {hasMultipleImages && (
+              <>
+                {/* Slideshow Controls */}
+                <div className="absolute top-1/2 left-2 right-2 flex justify-between transform -translate-y-1/2">
+                  <button 
+                    onClick={handlePrevImage}
+                    disabled={currentImageIndex === 0}
+                    className="bg-black/30 text-white rounded-full p-2 disabled:opacity-50 disabled:cursor-not-allowed hover:bg-black/50 transition-colors"
+                    aria-label="Previous image"
+                  >
+                    <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" /></svg>
+                  </button>
+                  <button 
+                    onClick={handleNextImage}
+                    disabled={currentImageIndex === project.detailImage.length - 1}
+                    className="bg-black/30 text-white rounded-full p-2 disabled:opacity-50 disabled:cursor-not-allowed hover:bg-black/50 transition-colors"
+                    aria-label="Next image"
+                  >
+                    <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /></svg>
+                  </button>
+                </div>
+
+                {/* Slideshow Indicators */}
+                <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex space-x-2">
+                  {project.detailImage.map((_, index) => (
+                    <button
+                      key={index}
+                      onClick={() => setCurrentImageIndex(index)}
+                      className={`w-2 h-2 rounded-full ${currentImageIndex === index ? 'bg-white' : 'bg-gray-500'} hover:bg-white/80 transition-colors`}
+                      aria-label={`Go to image ${index + 1}`}
+                    />
+                  ))}
+                </div>
+              </>
+            )}
           </div>
         </div>
       </div>
