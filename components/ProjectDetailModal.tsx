@@ -1,0 +1,116 @@
+import React, { useEffect, useState } from 'react';
+import { Project } from '../types';
+
+interface ProjectDetailModalProps {
+  project: Project | null;
+  onClose: () => void;
+}
+
+const DetailSection: React.FC<{ title: string, children: React.ReactNode }> = ({ title, children }) => (
+  <div className="mb-6">
+    <h3 className="text-sm font-semibold text-neutral-400 uppercase tracking-wider mb-2">{title}</h3>
+    <div className="text-neutral-200">{children}</div>
+  </div>
+);
+
+const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClose }) => {
+  const [isVisible, setIsVisible] = useState(false);
+
+  useEffect(() => {
+    if (project) {
+      // Delay visibility to allow the component to mount first, then animate
+      const timer = setTimeout(() => setIsVisible(true), 10);
+      return () => clearTimeout(timer);
+    } else {
+      setIsVisible(false);
+    }
+  }, [project]);
+
+  const handleClose = () => {
+    setIsVisible(false);
+    // Delay closing to allow the animation to finish
+    setTimeout(onClose, 300); 
+  };
+  
+  const handleBackdropClick = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (e.target === e.currentTarget) {
+      handleClose();
+    }
+  };
+  
+  if (!project) return null;
+
+  return (
+    <div
+      className={`fixed inset-0 z-50 flex items-center justify-center p-4 transition-opacity duration-300 ${isVisible ? 'opacity-100' : 'opacity-0'}`}
+      onClick={handleBackdropClick}
+    >
+      <div className="absolute inset-0 bg-black/70 backdrop-blur-sm"></div>
+      
+      <div 
+        className={`relative bg-gray-900/50 border border-gray-700 backdrop-blur-xl rounded-lg shadow-2xl w-full max-w-7xl max-h-[90vh] overflow-hidden flex flex-col transition-all duration-300 ease-in-out ${isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'}`}
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="project-title"
+      >
+        {/* Header */}
+        <header className="flex items-center justify-between p-4 border-b border-gray-700 flex-shrink-0">
+          <h2 id="project-title" className="text-xl font-bold text-white">{project.title}</h2>
+          <button 
+            onClick={handleClose} 
+            className="text-gray-400 hover:text-white bg-gray-700/50 rounded-full p-1.5"
+            aria-label="Close project details"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" /></svg>
+          </button>
+        </header>
+
+        {/* Main Content */}
+        <div className="flex-1 flex flex-col lg:flex-row overflow-hidden">
+          {/* Left Column: Details */}
+          <div className="w-full lg:w-1/3 p-6 md:p-8 text-sm overflow-y-auto">
+            <DetailSection title="My role">
+              <p>{project.role}</p>
+            </DetailSection>
+
+            <DetailSection title="Project description">
+              <p className="font-semibold text-neutral-300">Industry: <span className="font-normal">{project.industry}</span></p>
+              <p className="mt-4 font-semibold text-neutral-300">Problem:</p>
+              <p>{project.problem}</p>
+              <p className="mt-4 font-semibold text-neutral-300">Solution:</p>
+              <p>{project.solution}</p>
+              <p className="mt-4 font-semibold text-neutral-300">Outcome:</p>
+              <p>{project.outcome}</p>
+            </DetailSection>
+            
+            <DetailSection title="Skills and deliverables">
+              <div className="flex flex-wrap gap-2">
+                {project.tags.map(tag => (
+                  <span key={tag} className="bg-gray-700 text-cyan-300 text-xs font-medium px-3 py-1.5 rounded-md">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </DetailSection>
+
+            <div className="border-t border-gray-700 mt-6 pt-4 text-xs text-neutral-500">
+              <p>Published on {project.publishedDate}</p>
+              <a href="#" className="mt-2 text-red-500 hover:underline">Report an issue</a>
+            </div>
+          </div>
+
+          {/* Right Column: Image */}
+          <div className="w-full lg:w-2/3 bg-gray-900 flex items-center justify-center p-6 md:p-8 overflow-hidden">
+            <img 
+              src={project.detailImage} 
+              alt={`${project.title} diagram`} 
+              className="max-w-full max-h-full w-auto h-auto object-contain rounded-md shadow-lg"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default ProjectDetailModal;
