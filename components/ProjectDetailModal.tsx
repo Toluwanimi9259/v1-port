@@ -66,7 +66,7 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
       ></div>
       
       <div 
-        className={`relative bg-gray-900/50 border border-gray-700 backdrop-blur-xl rounded-lg shadow-2xl w-full max-w-7xl max-h-[90vh] overflow-hidden flex flex-col transition-all duration-300 ease-in-out ${isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'}`}
+        className={`relative bg-gray-900/50 border border-gray-700 backdrop-blur-xl rounded-lg shadow-2xl w-full max-w-7xl max-h-[90vh] overflow-hidden flex flex-col transition-[transform,opacity] duration-500 ease-in-out ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-full'}`}
         role="dialog"
         aria-modal="true"
         aria-labelledby="project-title"

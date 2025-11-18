@@ -16,26 +16,28 @@ const Navbar: React.FC<NavbarProps> = ({ currentPage, setCurrentPage }) => {
             A. DOE
           </a>
         </div>
-        <ul className="hidden md:flex items-center space-x-8">
-          {NAV_LINKS.map((link) => (
-            <li key={link.name}>
-              <a
-                href="#"
-                onClick={(e) => { e.preventDefault(); setCurrentPage(link.page); }}
-                className={`text-sm font-medium transition-colors duration-300 relative ${
-                  currentPage === link.page
-                    ? 'text-cyan-400'
-                    : 'text-neutral-400 hover:text-white'
-                }`}
-              >
-                {link.name}
-                {currentPage === link.page && (
-                  <span className="absolute -bottom-1 left-0 w-full h-0.5 bg-cyan-400"></span>
-                )}
-              </a>
-            </li>
-          ))}
-        </ul>
+        <div className="flex-1 flex justify-center">
+          <ul className="hidden md:flex items-center space-x-8">
+            {NAV_LINKS.map((link) => (
+              <li key={link.name}>
+                <a
+                  href="#"
+                  onClick={(e) => { e.preventDefault(); setCurrentPage(link.page); }}
+                  className={`text-sm font-medium transition-colors duration-300 relative ${
+                    currentPage === link.page
+                      ? 'text-cyan-400'
+                      : 'text-neutral-400 hover:text-white'
+                  }`}
+                >
+                  {link.name}
+                  {currentPage === link.page && (
+                    <span className="absolute -bottom-1 left-0 w-full h-0.5 bg-cyan-400"></span>
+                  )}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
       </nav>
     </header>
   );
