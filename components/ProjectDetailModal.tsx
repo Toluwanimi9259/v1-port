@@ -87,9 +87,6 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
         <div className="flex-1 flex flex-col lg:flex-row overflow-hidden">
           {/* Left Column: Details */}
           <div className="w-full lg:w-1/3 p-6 md:p-8 text-sm overflow-y-auto">
-            <DetailSection title="My role">
-              <p>{project.role}</p>
-            </DetailSection>
 
             <DetailSection title="Project description">
               <p className="font-semibold text-neutral-300">Industry: <span className="font-normal">{project.industry}</span></p>
@@ -104,7 +101,7 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
             <DetailSection title="Skills and deliverables">
               <div className="flex flex-wrap gap-2">
                 {project.tags.map(tag => (
-                  <span key={tag} className="bg-gray-700 text-cyan-300 text-xs font-medium px-3 py-1.5 rounded-md">
+                  <span key={tag} className="bg-gray-700 text-accent-beige text-xs font-medium px-3 py-1.5 rounded-md">
                     {tag}
                   </span>
                 ))}

@@ -11,7 +11,6 @@ export interface Project {
   link?: string;
   thumbnail: string;
   // New detailed fields for the modal
-  role: string;
   industry: string;
   problem: string;
   solution: string;
