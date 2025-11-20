@@ -5,6 +5,7 @@ export const NAV_LINKS = [
   { name: 'About', path: '#about' },
   { name: 'Experience', path: '#experience' },
   { name: 'Projects', path: '#projects' },
+  { name: 'Contact', path: '#contact' },
 ];
 
 export const EXPERIENCE_DATA: Experience[] = [
@@ -49,6 +50,11 @@ export const EXPERIENCE_DATA: Experience[] = [
   }
 ];
 
+export const SOCIAL_LINKS = [
+  { name: 'LinkedIn', url: 'https://www.linkedin.com/in/toluwanimi-leigh', icon: 'linkedin' },
+  { name: 'Email', url: 'mailto:issacleigh19@gmail.com', icon: 'email' },
+  { name: 'Cal.com', url: 'https://cal.com/issac-leigh/30min', icon: 'calendar' }
+];
 
 export const PROJECTS_DATA: Project[] = [
   {

@@ -5,6 +5,7 @@ import HomePage from './components/HomePage';
 import AboutPage from './components/AboutPage';
 import ExperiencePage from './components/ExperiencePage';
 import ProjectsPage from './components/ProjectsPage';
+import ContactPage from './components/ContactPage';
 import ProjectDetailModal from './components/ProjectDetailModal';
 
 const App: React.FC = () => {
@@ -20,7 +21,7 @@ const App: React.FC = () => {
       <div className="absolute inset-0 h-full w-full bg-transparent bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
       <div className="relative z-10">
         <Navbar />
-        <main className="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <main className="w-full px-4 md:px-8 lg:px-16 xl:px-24 py-16">
           <div id="home">
             <HomePage />
           </div>
@@ -32,6 +33,9 @@ const App: React.FC = () => {
           </div>
           <div id="projects">
             <ProjectsPage onProjectSelect={setSelectedProject} />
+          </div>
+          <div id="contact">
+            <ContactPage />
           </div>
         </main>
       </div>
