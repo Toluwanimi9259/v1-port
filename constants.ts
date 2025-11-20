@@ -1,10 +1,54 @@
-import { Page, Project } from './types';
+import { Project, Experience } from './types';
 
 export const NAV_LINKS = [
-  { name: 'Home', page: Page.Home },
-  { name: 'About', page: Page.About },
-  { name: 'Projects', page: Page.Projects },
+  { name: 'Home', path: '#home' },
+  { name: 'About', path: '#about' },
+  { name: 'Experience', path: '#experience' },
+  { name: 'Projects', path: '#projects' },
 ];
+
+export const EXPERIENCE_DATA: Experience[] = [
+  {
+    title: 'AI Automation Engineer',
+    company: 'upwork',
+    date: 'June 2025 - Present',
+    description: [
+      'Developed AI automation solutions to optimize business processes, significantly saving time and costs.',
+      'Utilized platforms like n8n and Apify for effective web scraping and data management.',
+      'Collaborated with cross-functional teams to identify automation opportunities and implement innovative solutions.'
+    ]
+  },
+  {
+    title: 'Business Data Analyst',
+    company: 'HNG Tech',
+    date: 'February 2025 - April 2025',
+    description: [
+      'Implemented web scraping techniques to gather and analyze customer reviews of over 3 million rows.',
+      'Conducted sentiment analysis with VADER and TextBlob, identifying themes in customer feedback to refine product offerings.',
+      'Configured Large Language Models using prompt engineering to extract insights from unstructured data.',
+      'Performed SWOT and competitive analyses, delivering data-driven recommendations that improved market positioning by 15%.'
+    ]
+  },
+  {
+    title: 'Business Data Analyst',
+    company: 'LearnwithWIDA',
+    date: 'February 2025 - March 2025',
+    description: [
+      'Conducted data engineering and financial analysis to support business decision-making.',
+      'Collected, cleaned, and analyzed datasets to optimize business processes and enhance operational efficiency.',
+      'Proposed data-driven strategies that significantly improved customer satisfaction scores.'
+    ]
+  },
+  {
+    title: 'Business Analyst',
+    company: 'Cognifyz Technologies',
+    date: 'January 2025 - February 2025',
+    description: [
+      'Led the design and implementation of business analysis frameworks, enhancing data reporting processes by 30%.'
+    ]
+  }
+];
+
 
 export const PROJECTS_DATA: Project[] = [
   {

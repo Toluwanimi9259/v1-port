@@ -10,11 +10,11 @@ const HomePage: React.FC = () => {
           <span className="text-cyan-400">Delivering Simplicity.</span>
         </h1>
         <p className="mt-6 text-lg sm:text-xl text-neutral-400 max-w-2xl mx-auto">
-          I'm Alex Doe, a Business Process Automation Specialist. I leverage powerful tools like n8n and Python to build intelligent workflows that streamline operations, eliminate repetitive tasks, and unlock your business's true potential.
+          I'm Toluwanimi Leigh, an AI Engineer and Business Operations Analyst. I specialize in developing and implementing AI-driven solutions to streamline business processes, identify opportunities for automation, and drive operational efficiency.
         </p>
         <div className="mt-10">
           <a
-            href="mailto:contact@alexdoe.com"
+            href="mailto:issacleigh19@gmail.com"
             className="bg-cyan-500 text-white font-semibold py-3 px-8 rounded-lg hover:bg-cyan-600 transition-colors duration-300"
           >
             Get In Touch
