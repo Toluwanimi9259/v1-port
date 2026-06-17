@@ -61,9 +61,9 @@ export const PROJECTS_DATA: Project[] = [
     title: 'AI-Driven Proposal Generator',
     description: 'An AI-driven proposal generator that uses JotForm triggers, Google Drive, and OpenAI to automate personalized sales pitches.',
     tags: ['Jotform', 'n8n', 'OpenAI API', 'Google Docs'],
-    thumbnail: 'https://res.cloudinary.com/dm6lvlhg3/image/upload/v1763541442/Gemini_Generated_Image_khtn7qkhtn7qkhtn_msop1u.png',
+    thumbnail: '/proposal_generator_diagram.png',
     detailImage: [
-      'https://res.cloudinary.com/dm6lvlhg3/image/upload/v1763541442/Gemini_Generated_Image_khtn7qkhtn7qkhtn_msop1u.png',
+      '/proposal_generator_diagram.png',
       'https://res.cloudinary.com/dm6lvlhg3/image/upload/v1763541628/Screenshot_2025-11-02_120717_nr1npq.jpg'
     ],
 
