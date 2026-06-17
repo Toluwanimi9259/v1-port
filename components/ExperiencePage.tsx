@@ -4,7 +4,7 @@ import { EXPERIENCE_DATA } from '../constants';
 
 const ExperiencePage: React.FC = () => {
   return (
-    <section className="py-20 relative overflow-hidden">
+    <section className="min-h-screen flex flex-col justify-center py-24 relative overflow-hidden">
       {/* Background glow */}
       <div className="absolute left-1/4 top-1/2 w-96 h-96 bg-cyan-500/5 rounded-full blur-3xl -z-10"></div>
 
@@ -41,7 +41,7 @@ const ExperiencePage: React.FC = () => {
                 whileInView={{ scale: 1 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ type: 'spring', stiffness: 200, damping: 10, delay: index * 0.1 + 0.2 }}
-                className="absolute left-8 top-1.5 w-4.5 h-4.5 bg-cyan-500 rounded-full border-4 border-gray-900 z-10 shadow-[0_0_10px_rgba(6,182,212,0.5)]"
+                className="absolute left-8 top-1.5 w-4.5 h-4.5 bg-cyan-500 rounded-full border-4 border-black z-10 shadow-[0_0_10px_rgba(6,182,212,0.5)]"
               />
               
               {/* Content card */}

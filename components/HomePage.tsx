@@ -34,7 +34,7 @@ const HomePage: React.FC = () => {
   };
 
   return (
-    <section className="flex flex-col md:flex-row items-center justify-center min-h-[calc(100vh-8rem)] py-12 md:py-0">
+    <section className="flex flex-col md:flex-row items-center justify-center min-h-screen py-24 md:py-0">
       <motion.div 
         variants={containerVariants}
         initial="hidden"

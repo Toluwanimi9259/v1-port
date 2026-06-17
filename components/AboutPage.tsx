@@ -35,7 +35,7 @@ const AboutPage: React.FC = () => {
   };
 
   return (
-    <section className="py-20 relative overflow-hidden">
+    <section className="min-h-screen flex flex-col justify-center py-24 relative overflow-hidden">
       {/* Decorative background gradients */}
       <div className="absolute right-0 top-1/4 w-72 h-72 bg-cyan-500/5 rounded-full blur-3xl -z-10"></div>
       <div className="absolute left-0 bottom-1/4 w-72 h-72 bg-accent-beige/5 rounded-full blur-3xl -z-10"></div>

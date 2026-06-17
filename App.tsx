@@ -20,11 +20,11 @@ const App: React.FC = () => {
 
   return (
     <ReactLenis root options={{ lerp: 0.1, duration: 1.2, smoothWheel: true }}>
-      <div className="min-h-screen bg-gray-900 font-sans relative">
-      <div className="absolute inset-0 h-full w-full bg-transparent bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
+      <div className="min-h-screen bg-black font-sans relative">
+      <div className="absolute inset-0 h-full w-full bg-transparent bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-[size:24px_24px]"></div>
       <div className="relative z-10">
         <Navbar />
-        <main className="w-full px-4 md:px-8 lg:px-16 xl:px-24 py-16">
+        <main className="w-full px-4 md:px-8 lg:px-16 xl:px-24">
           <div id="home">
             <HomePage />
           </div>

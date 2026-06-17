@@ -34,7 +34,7 @@ const Navbar: React.FC = () => {
       initial={{ y: -80, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-      className="fixed top-0 left-0 right-0 z-50 bg-gray-900/60 border-b border-gray-800/20 backdrop-blur-md"
+      className="fixed top-0 left-0 right-0 z-50 bg-black/60 border-b border-gray-950 backdrop-blur-md"
     >
       <nav className="container mx-auto flex items-center justify-between p-4 text-neutral-300">
         <motion.div 

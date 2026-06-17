@@ -25,7 +25,7 @@ Message: ${message}`)}`;
   };
 
   return (
-    <section className="py-20 relative overflow-hidden">
+    <section className="min-h-screen flex flex-col justify-center py-24 relative overflow-hidden">
       {/* Background neon glows */}
       <div className="absolute right-10 bottom-10 w-80 h-80 bg-cyan-500/5 rounded-full blur-3xl -z-10"></div>
       
