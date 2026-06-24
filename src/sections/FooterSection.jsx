@@ -9,7 +9,7 @@ const FooterSection = () => {
   return (
     <section className="footer-section">
       <img
-        src="/images/new-dip2.jpg"
+        // src="/images/new-dip2.jpg"
         alt=""
         className="w-full object-cover -translate-y-1"
       />
