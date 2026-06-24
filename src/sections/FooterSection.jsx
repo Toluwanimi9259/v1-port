@@ -9,7 +9,7 @@ const FooterSection = () => {
   return (
     <section className="footer-section">
       <img
-        src="/images/footer-dip.png"
+        src="/images/new-dip2.jpg"
         alt=""
         className="w-full object-cover -translate-y-1"
       />
@@ -21,13 +21,7 @@ const FooterSection = () => {
           </h1>
         </div>
 
-        {isMobile ? (
-          <img
-            src="/images/footer-drink.png"
-            className="absolute top-0 object-contain opacity-20 pointer-events-none"
-            alt=""
-          />
-        ) : (
+        {!isMobile && (
           <video
             src="/videos/splash.mp4"
             autoPlay
@@ -76,9 +70,9 @@ const FooterSection = () => {
             <p className="text-xs text-neutral-400 font-paragraph leading-relaxed mb-6">
               Have a process that needs optimization? Let's discuss how we can build an autonomous workflow system for your business.
             </p>
-            <form 
-              action="mailto:issacleigh19@gmail.com" 
-              method="post" 
+            <form
+              action="mailto:issacleigh19@gmail.com"
+              method="post"
               encType="text/plain"
               className="flex justify-between items-center border-b border-neutral-800 pb-3"
             >

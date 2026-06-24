@@ -39,6 +39,12 @@ const BenefitSection = () => {
         opacity: 1,
         clipPath: "polygon(0% 0%, 100% 0, 100% 100%, 0% 100%)",
         ease: "circ.out",
+      })
+      .to(".benefit-section .fifth-title", {
+        duration: 1,
+        opacity: 1,
+        clipPath: "polygon(0% 0%, 100% 0, 100% 100%, 0% 100%)",
+        ease: "circ.out",
       });
   });
 
@@ -87,6 +93,23 @@ const BenefitSection = () => {
 
           <div className="md:mt-8 mt-10">
             <p className="text-neutral-400 font-paragraph text-sm">And complete peace of mind ...</p>
+          </div>
+
+          <div className="mt-16 md:mt-24 mb-10 z-25 relative">
+            <a 
+              href="https://youtube.com/@techafreshh" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="hover:scale-105 transition-transform duration-300 block cursor-pointer"
+            >
+              <ClipPathTitle
+                title={"I also create content on youtube"}
+                color={"#ffffff"}
+                bg={"#ff0000"}
+                className={"fifth-title"}
+                borderColor={"#222123"}
+              />
+            </a>
           </div>
         </div>
       </div>

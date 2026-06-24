@@ -1,18 +1,36 @@
 const projectsList = [
+  //   {
+  //     title: "AI-Driven Proposal Generator",
+  //     description: "An AI proposal generator using JotForm triggers, Google Drive, and OpenAI to automate personalized sales pitches.",
+  //     tags: ["Jotform", "n8n", "OpenAI API", "Google Docs"],
+  //     thumbnail: "/proposal_generator_diagram.png",
+  //     detailImage: [
+  //       "/proposal_generator_diagram.png",
+  //       "https://res.cloudinary.com/dm6lvlhg3/image/upload/v1763541628/Screenshot_2025-11-02_120717_nr1npq.jpg"
+  //     ],
+  //     industry: "Sales Automation",
+  //     problem: "Creating personalized sales proposals was time-consuming and inconsistent. Each proposal required manual writing, formatting, and coordination between templates and client data.",
+  //     solution: "I built an AI-driven proposal generator that uses JotForm triggers, Google Drive for template management, and OpenAI to transcribe sales calls and create dynamic content. Through n8n, the system automates data retrieval, document updates, and PDF delivery.",
+  //     outcome: "Proposal creation time dropped from hours to minutes, with personalized, well-formatted proposals sent automatically.",
+  //     publishedDate: "Nov 2, 2025",
+  //     color: "cyan",
+  //     rotation: "md:rotate-[-4deg] rotate-0"
+  //   },
   {
-    title: "AI-Driven Proposal Generator",
-    description: "An AI proposal generator using JotForm triggers, Google Drive, and OpenAI to automate personalized sales pitches.",
-    tags: ["Jotform", "n8n", "OpenAI API", "Google Docs"],
-    thumbnail: "/proposal_generator_diagram.png",
+    title: "AI Interviewer Agent",
+    description: "A real-time voice AI application that conducts interactive job interviews.",
+    tags: ["Python", "Livekit", "OpenAI API", "React"],
+    thumbnail: "https://res.cloudinary.com/dm6lvlhg3/image/upload/v1782308714/Screenshot_2026-05-24_115619_cyd31v.jpg",
     detailImage: [
-      "/proposal_generator_diagram.png",
-      "https://res.cloudinary.com/dm6lvlhg3/image/upload/v1763541628/Screenshot_2025-11-02_120717_nr1npq.jpg"
+      "https://res.cloudinary.com/dm6lvlhg3/image/upload/v1782308710/Screenshot_2026-05-23_225823_oerw4i.jpg",
+      "https://res.cloudinary.com/dm6lvlhg3/image/upload/v1782308714/Screenshot_2026-05-24_115619_cyd31v.jpg"
+
     ],
-    industry: "Sales Automation",
-    problem: "Creating personalized sales proposals was time-consuming and inconsistent. Each proposal required manual writing, formatting, and coordination between templates and client data.",
-    solution: "I built an AI-driven proposal generator that uses JotForm triggers, Google Drive for template management, and OpenAI to transcribe sales calls and create dynamic content. Through n8n, the system automates data retrieval, document updates, and PDF delivery.",
-    outcome: "Proposal creation time dropped from hours to minutes, with personalized, well-formatted proposals sent automatically.",
-    publishedDate: "Nov 2, 2025",
+    industry: "HR Automation",
+    problem: "The client needed a way to screen candidates quickly and efficiently. Traditional methods were time-consuming and inconsistent.",
+    solution: "I built an AI interviewer agent that uses Python, Livekit, OpenAI API, and React to conduct interactive job interviews. The agent is able to extract data from the interview and create a summary of the candidate's responses.",
+    outcome: "The client can now screen candidates quickly and efficiently, with personalized, well-formatted responses.",
+    publishedDate: "May 2, 2026",
     color: "cyan",
     rotation: "md:rotate-[-4deg] rotate-0"
   },
@@ -115,7 +133,7 @@ const nutrientLists = [
 
 const cards = [
   {
-    src: "/videos/f1.mp4",
+    src: "/videos/pin-video.mp4",
     rotation: "rotate-z-[-8deg]",
     type: "experience",
     title: "AI Automation Engineer",
@@ -129,7 +147,7 @@ const cards = [
     translation: "translate-y-[-5%]"
   },
   {
-    src: "/videos/f2.mp4",
+    src: "/videos/pin-video.mp4",
     rotation: "rotate-z-[4deg]",
     type: "experience",
     title: "Business Data Analyst",
@@ -142,7 +160,7 @@ const cards = [
     ]
   },
   {
-    src: "/videos/f3.mp4",
+    src: "/videos/pin-video.mp4",
     rotation: "rotate-z-[-4deg]",
     type: "experience",
     title: "Business Data Analyst",
@@ -156,7 +174,7 @@ const cards = [
     translation: "translate-y-[-5%]"
   },
   {
-    src: "/videos/f4.mp4",
+    src: "/videos/pin-video.mp4",
     rotation: "rotate-z-[4deg]",
     type: "experience",
     title: "Business Analyst Intern",
@@ -169,7 +187,7 @@ const cards = [
     translation: "translate-y-[5%]"
   },
   {
-    src: "/videos/f5.mp4",
+    src: "/videos/pin-video.mp4",
     rotation: "rotate-z-[-8deg]",
     type: "testimonial",
     title: "Stellar Automation Work",
@@ -180,7 +198,7 @@ const cards = [
     ]
   },
   {
-    src: "/videos/f6.mp4",
+    src: "/videos/pin-video.mp4",
     rotation: "rotate-z-[4deg]",
     type: "testimonial",
     title: "Exceptional AI Integrations",
@@ -192,7 +210,7 @@ const cards = [
     translation: "translate-y-[5%]"
   },
   {
-    src: "/videos/f7.mp4",
+    src: "/videos/pin-video.mp4",
     rotation: "rotate-z-[-3deg]",
     type: "testimonial",
     title: "Incredible Time Saver",
@@ -208,7 +226,9 @@ const cards = [
 const socialLinks = [
   { name: "LinkedIn", url: "https://www.linkedin.com/in/toluwanimi-leigh", icon: "linkedin" },
   { name: "Email", url: "mailto:issacleigh19@gmail.com", icon: "email" },
-  { name: "Cal.com", url: "https://cal.com/issac-leigh/30min", icon: "calendar" }
+  { name: "GitHub", url: "https://github.com/techafreshh", icon: "github" },
+  { name: "X", url: "https://x.com/_techafreshh", icon: "x" },
+  { name: "YouTube", url: "https://www.youtube.com/@techafresh", icon: "youtube" }
 ];
 
 export { projectsList as flavorlists, nutrientLists, cards, socialLinks };

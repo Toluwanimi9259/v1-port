@@ -94,12 +94,12 @@ const HeroSection = () => {
             className="hero-text-scroll"
           >
             <div className="hero-subtitle">
-              <h1>AI 'n Shii</h1>
+              <h1>AI Engineer</h1>
             </div>
           </div>
 
           <h2>
-            I design and build autonomous AI workflows, data scraping pipelines, and custom API integrations to eliminate manual overhead and scale business operations.
+            I design and build autonomous AI workflows, AI applications, and custom API integrations to eliminate manual overhead and scale business operations.
           </h2>
 
           <button

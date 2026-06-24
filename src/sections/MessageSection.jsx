@@ -61,7 +61,7 @@ const MessageSection = () => {
         </div>
 
         <div className="overflow-hidden">
-          <h1 className="second-title uppercase">into autonomous workflows.</h1>
+          <h1 className="second-title uppercase">into autonomous workflows & A.I applications.</h1>
         </div>
       </div>
     </section>

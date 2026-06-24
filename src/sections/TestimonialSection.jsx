@@ -89,7 +89,7 @@ const TestimonialSection = () => {
               loop
               className="absolute inset-0 size-full object-cover opacity-20 group-hover:opacity-40 transition-opacity duration-500 z-0"
             />
-            
+
             <div className="relative z-10 flex flex-col justify-between h-full text-white pointer-events-none select-none">
               {/* Header */}
               <div className="flex justify-between items-center">

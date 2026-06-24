@@ -6,7 +6,7 @@ import gsap from "gsap";
 import MessageSection from "./sections/MessageSection";
 import FlavorSection from "./sections/FlavorSection";
 import { useGSAP } from "@gsap/react";
-import NutritionSection from "./sections/NutritionSection";
+// import NutritionSection from "./sections/NutritionSection";
 import BenefitSection from "./sections/BenefitSection";
 import TestimonialSection from "./sections/TestimonialSection";
 import FooterSection from "./sections/FooterSection";
@@ -32,7 +32,7 @@ const App = () => {
           <HeroSection />
           <MessageSection />
           <FlavorSection onProjectSelect={setSelectedProject} />
-          <NutritionSection />
+          {/* <NutritionSection /> */}
 
           <div>
             <BenefitSection />
@@ -43,9 +43,9 @@ const App = () => {
         </div>
       </div>
 
-      <ProjectDetailModal 
-        project={selectedProject} 
-        onClose={() => setSelectedProject(null)} 
+      <ProjectDetailModal
+        project={selectedProject}
+        onClose={() => setSelectedProject(null)}
       />
     </main>
   );
